@@ -35,7 +35,7 @@
    ```env
    VITE_AI_PROVIDER=local
    VITE_LOCAL_LLM_BASE_URL=http://localhost:11434/v1
-   VITE_LOCAL_LLM_MODEL=llama3.1
+   VITE_LOCAL_LLM_MODEL=qwen3:4b
    ```
 
 4. Запусти приложение:
