@@ -1,0 +1,44 @@
+# Private inputs
+context/
+data/
+docs/private/
+private_docs/
+
+# Generated indexes and derived private artifacts
+indexes/
+outputs/
+reports/private/
+reports/private/day22_control_questions.md
+reports/private/day24_questions.md
+reports/private/day24_rag_evaluation.md
+reports/private/day25_scenarios.jsonl
+reports/private/day25_rag_memory_evaluation.md
+*.faiss
+*.jsonl
+*.sqlite
+*.sqlite3
+*.db
+*.npy
+*.npz
+*.pkl
+
+# Local embedding models and caches
+models/
+.cache/
+
+# Local configuration
+.env
+.env.local
+
+# Node dependencies and builds
+node_modules/
+dist/
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# macOS
+.DS_Store

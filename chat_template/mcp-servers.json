@@ -1,0 +1,20 @@
+{
+  "servers": [
+    {
+      "id": "youtrack",
+      "name": "YouTrack",
+      "url": "http://127.0.0.1:8787/mcp",
+      "authTokenEnv": "YOUTRACK_MCP_TOKEN",
+      "enabled": true,
+      "allowedTools": ["youtrack_search_issues", "youtrack_get_issue"]
+    },
+    {
+      "id": "notes",
+      "name": "Notes",
+      "url": "http://127.0.0.1:8788/mcp",
+      "authTokenEnv": "NOTES_MCP_TOKEN",
+      "enabled": true,
+      "allowedTools": ["notes_save", "notes_read", "notes_list"]
+    }
+  ]
+}
