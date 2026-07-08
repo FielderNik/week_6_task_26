@@ -1885,6 +1885,10 @@ async function updateRagTaskMemoryAfterAnswer(
     return;
   }
 
+  if (settings.provider === "local") {
+    return;
+  }
+
   try {
     const updateSettings: ChatSettings = {
       ...settings,
